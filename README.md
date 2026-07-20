@@ -1,5 +1,5 @@
 <h1 align="center">Ankit Pareek</h1>
-<h3 align="center">Full Stack Developer · React · Next.js · Node.js</h3>
+<h3 align="center">Senior Software Engineer · React · Next.js · Node.js · TypeScript</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pareek-ankit/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
@@ -11,12 +11,43 @@
 
 ### About Me
 
-I build production-grade web applications with a focus on clean architecture, performance, and user experience. Currently shipping [**InstantBiodata**](https://instantbiodata.com) — a biodata builder used by thousands of users across India.
+Senior Software Engineer at **Tech Mahindra** (currently deployed to **WTW**), building scalable enterprise frontend applications with React, TypeScript, and modern tooling. Previously worked on **Mastercard's SessionM** loyalty platform. On the side, I ship [**InstantBiodata**](https://instantbiodata.com) — a biodata builder used by thousands of users across India.
 
-- 🔭 **Building:** [InstantBiodata](https://instantbiodata.com) — generate, customize, and download marriage biodatas instantly
-- 🌱 **Learning:** GraphQL · AWS (Lambda, S3, CloudFront) · System Design
-- 💬 **Ask me about:** React, Next.js, Node.js, TypeScript, or shipping side-projects to production
+- 🔭 **Currently:** Frontend Developer at WTW (via Tech Mahindra)
+- 🛠️ **Side Project:** [InstantBiodata](https://instantbiodata.com) — generate, customize, and download marriage biodatas instantly
+- 🌱 **Learning:** GraphQL · AWS · System Design
+- 💬 **Ask me about:** React, Next.js, TypeScript, design systems, or shipping side-projects to production
 - ⚡ **Fun fact:** I can debug my code faster than I can choose a Netflix show
+
+---
+
+### Professional Experience
+
+**WTW (Willis Towers Watson)** · Frontend Developer · _via Tech Mahindra (Current)_
+
+> Building enterprise web applications for business-critical workflows
+
+- Developing responsive, accessible UIs with **React, TypeScript, HTML5, CSS3**
+- Building reusable component libraries and integrating REST APIs
+- Improving maintainability, performance, and UX across the platform
+- Collaborating with cross-functional teams in Agile ceremonies, code reviews, and production support
+
+**Mastercard (SessionM)** · Senior Software Engineer · _via Tech Mahindra_
+
+> Worked on Mastercard's loyalty and engagement platform
+
+- Built scalable frontend applications using **React, TypeScript, NX monorepo** architecture
+- Developed and maintained reusable UI components with **Storybook** following design system principles
+- Managed state with **Redux Toolkit** and **TanStack Query**; optimized app performance
+- Ensured code quality with **Jest, React Testing Library, Cypress** E2E testing
+
+**NeoSoft Technologies** · MERN Stack Developer
+
+> Full-stack development across the complete SDLC
+
+- Built full-stack web apps with **MongoDB, Express.js, React, Node.js**
+- Implemented RESTful APIs, integrated backend services, and delivered scalable solutions
+- Participated in requirement analysis, feature development, testing, debugging, and deployment
 
 ---
 
