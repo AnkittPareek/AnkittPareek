@@ -1,44 +1,99 @@
-<h1 align="center">Hi 👋, I'm Ankit Pareek</h1> <h3 align="center">A Passionate Full Stack Developer from India</h3> <img align="right" alt="coding" width="380" height="240" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"> <p align="left"> <img src="https://komarev.com/ghpvc/?username=ankittpareek&label=Profile%20views&color=0e75b6&style=flat" alt="ankittpareek" /> </p>
-🔭 I’m currently working on building scalable web applications
-🌱 I’m currently learning GraphQL and AWS cloud services
-💬 Ask me about React, Node.js, or solving complex tech problems
-📄 Know about my experiences Resume
-⚡ Fun fact: I can debug my code faster than I can choose a Netflix show!
-<h3 align="left">Connect with me:</h3> <p align="left"> <a href="https://linkedin.com/in/pareek-ankit" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pareek-ankit" height="30" width="40" /></a> <a href="mailto:akpareek4@gmail.com" target="blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="email" height="30" width="40" /></a> </p>
-<h3 align="left">Languages and Tools:</h3> <p align="left"> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> </p>
+<h1 align="center">Ankit Pareek</h1>
+<h3 align="center">Full Stack Developer · React · Next.js · Node.js</h3>
 
-### 📊 GitHub Stats:
-<p align="center" >
-  <img src="https://github-readme-stats.vercel.app/api?username=AnkittPareek&show_icons=true&theme=default&hide=issues" alt="Ankit's GitHub Stats" width="50%"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnkittPareek&layout=compact&theme=default" alt="Top Languages" width="33%" />
-</p>
-
----
-
-### 🌟 Contribution Streak:
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnkittPareek&theme=default" alt="Ankit's Streak Stats" width="83%" />
+  <a href="https://www.linkedin.com/in/pareek-ankit/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:akpareek4@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://instantbiodata.com"><img src="https://img.shields.io/badge/InstantBiodata-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="InstantBiodata" /></a>
 </p>
 
 ---
 
-### 🏆 Achievements:
+### About Me
+
+I build production-grade web applications with a focus on clean architecture, performance, and user experience. Currently shipping [**InstantBiodata**](https://instantbiodata.com) — a biodata builder used by thousands of users across India.
+
+- 🔭 **Building:** [InstantBiodata](https://instantbiodata.com) — generate, customize, and download marriage biodatas instantly
+- 🌱 **Learning:** GraphQL · AWS (Lambda, S3, CloudFront) · System Design
+- 💬 **Ask me about:** React, Next.js, Node.js, TypeScript, or shipping side-projects to production
+- ⚡ **Fun fact:** I can debug my code faster than I can choose a Netflix show
+
+---
+
+### Tech Stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frameworks & Libraries**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Testing**
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![React Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+
+**Databases & Cloud**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+---
+
+### Featured Project
+
+<table>
+  <tr>
+    <td width="100%">
+      <h3><a href="https://instantbiodata.com">🚀 InstantBiodata</a></h3>
+      <p>A full-stack biodata builder that lets users create, customize, and download professional marriage biodatas in multiple languages and templates.</p>
+      <p>
+        <strong>Stack:</strong> Next.js · TypeScript · Razorpay · Vercel<br/>
+        <strong>Impact:</strong> Thousands of biodatas generated · Supports Hindi, English, Marathi & more
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### GitHub Stats
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AnkittPareek&theme=flat&no-frame=true&row=1&column=6" alt="GitHub Trophies" width="83%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AnkittPareek&show_icons=true&theme=github_dark&hide=issues&hide_border=true&bg_color=0d1117" />
+    <img src="https://github-readme-stats.vercel.app/api?username=AnkittPareek&show_icons=true&theme=default&hide=issues&hide_border=true" alt="GitHub Stats" width="48%" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AnkittPareek&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnkittPareek&layout=compact&theme=default&hide_border=true" alt="Top Languages" width="36%" />
+  </picture>
 </p>
 
----
-
-### 📈 Activity Graph:
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnkittPareek&theme=light" alt="Contribution Graph" width="83%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=AnkittPareek&theme=github-dark-blue&hide_border=true&background=0d1117" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnkittPareek&theme=default&hide_border=true" alt="Streak Stats" width="60%" />
+  </picture>
 </p>
 
 ---
 
-### 📫 Let's Connect:
-- 💌 Email: [akpareek4@gmail.com](mailto:akpareek4@gmail.com)  
-- 🌐 LinkedIn: [Ankit Pareek](https://www.linkedin.com/in/pareek-ankit/)  
----
-
- *"Learning never exhausts the mind."* 
+<p align="center">
+  <em>"Learning never exhausts the mind." — Leonardo da Vinci</em>
+</p>
